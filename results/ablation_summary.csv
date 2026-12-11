@@ -1,0 +1,11 @@
+dataset,horizon,seed,variant,test_mse,test_mae,mse_rel_vs_single_pct,mae_rel_vs_single_pct,alpha,selected_epoch
+traffic,96,2026,Single (matched),0.389013,0.266865,,,,11
+traffic,96,2026,BoundCorr (full),0.387356,0.263511,-0.426,-1.257,-0.053442,27
+traffic,96,2026,MSE-only loss,0.385802,0.265959,-0.826,-0.340,-0.019020,23
+traffic,96,2026,No validation-MAE constraint,0.387356,0.263511,-0.426,-1.257,-0.053442,27
+traffic,96,2026,Fallback rank 4,0.387120,0.264780,-0.487,-0.781,-0.023030,27
+etth1,96,2026,Single (matched),0.361695,0.388267,,,,9
+etth1,96,2026,BoundCorr (full),0.365583,0.390258,1.075,0.513,-0.087121,9
+etth1,96,2026,MSE-only loss,0.368430,0.393940,1.862,1.461,-0.083441,9
+etth1,96,2026,No validation-MAE constraint,0.365583,0.390258,1.075,0.513,-0.087121,9
+etth1,96,2026,Fallback rank 4,0.365609,0.390086,1.082,0.469,-0.083964,19

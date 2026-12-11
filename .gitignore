@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/
+data/
+*.download
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+*.npz
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

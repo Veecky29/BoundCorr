@@ -1,0 +1,109 @@
+{
+  "datasets": {
+    "ETTh1": {
+      "file": "ETT-small/ETTh1.csv",
+      "source_url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh1.csv",
+      "channels": 7,
+      "split": "fixed 12/4/4 months",
+      "train_val_test": [
+        8640,
+        2880,
+        2880
+      ],
+      "period_len": 24,
+      "batch_size": 64,
+      "sha256": "f18de3ad269cef59bb07b5438d79bb3042d3be49bdeecf01c1cd6d29695ee066",
+      "rows": 17420
+    },
+    "ETTh2": {
+      "file": "ETT-small/ETTh2.csv",
+      "source_url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTh2.csv",
+      "channels": 7,
+      "split": "fixed 12/4/4 months",
+      "train_val_test": [
+        8640,
+        2880,
+        2880
+      ],
+      "period_len": 24,
+      "batch_size": 64,
+      "sha256": "a3dc2c597b9218c7ce1cd55eb77b283fd459a1d09d753063f944967dd6b9218b",
+      "rows": 17420
+    },
+    "ETTm1": {
+      "file": "ETT-small/ETTm1.csv",
+      "source_url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTm1.csv",
+      "channels": 7,
+      "split": "fixed 12/4/4 months",
+      "train_val_test": [
+        34560,
+        11520,
+        11520
+      ],
+      "period_len": 4,
+      "batch_size": 64,
+      "sha256": "6ce1759b1a18e3328421d5d75fadcb316c449fcd7cec32820c8dafda71986c9e",
+      "rows": 69680
+    },
+    "ETTm2": {
+      "file": "ETT-small/ETTm2.csv",
+      "source_url": "https://raw.githubusercontent.com/zhouhaoyi/ETDataset/1d16c8f4f943005d613b5bc962e9eeb06058cf07/ETT-small/ETTm2.csv",
+      "channels": 7,
+      "split": "fixed 12/4/4 months",
+      "train_val_test": [
+        34560,
+        11520,
+        11520
+      ],
+      "period_len": 4,
+      "batch_size": 64,
+      "sha256": "db973ca252c6410a30d0469b13d696cf919648d0f3fd588c60f03fdbdbadd1fd",
+      "rows": 69680
+    },
+    "Electricity": {
+      "file": "electricity/electricity.csv",
+      "source_url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/2b66e59ee19dac8f6f19fb5d4997f289fdfea357/electricity/electricity.csv",
+      "channels": 321,
+      "split": "chronological 0.7/0.1/0.2",
+      "train_val_test": [
+        18412,
+        2632,
+        5260
+      ],
+      "period_len": 24,
+      "batch_size": 32,
+      "sha256": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad",
+      "rows": 26304
+    },
+    "Traffic": {
+      "file": "traffic/traffic.csv",
+      "source_url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/2b66e59ee19dac8f6f19fb5d4997f289fdfea357/traffic/traffic.csv",
+      "channels": 862,
+      "split": "chronological 0.7/0.1/0.2",
+      "train_val_test": [
+        12280,
+        1756,
+        3508
+      ],
+      "period_len": 24,
+      "batch_size": 32,
+      "sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+      "rows": 17544
+    },
+    "Exchange": {
+      "file": "exchange_rate/exchange_rate.csv",
+      "source_url": "https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/2b66e59ee19dac8f6f19fb5d4997f289fdfea357/exchange_rate/exchange_rate.csv",
+      "channels": 8,
+      "split": "chronological 0.7/0.1/0.2",
+      "train_val_test": [
+        5311,
+        760,
+        1517
+      ],
+      "period_len": 24,
+      "batch_size": 32,
+      "sha256": "48b4d9d3d508f5104162e85b9a6042e3557fde11aa9f2944eba8c0d0efc89842",
+      "rows": 7588
+    }
+  }
+}

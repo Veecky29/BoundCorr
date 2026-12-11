@@ -1,0 +1,80 @@
+{
+  "lookback": 720,
+  "horizons": [
+    96,
+    192,
+    336,
+    720
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "features": "M",
+  "drop_last": false,
+  "optimizer": {
+    "name": "Adam",
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ]
+  },
+  "epochs": 30,
+  "early_stopping_patience": 10,
+  "single": {
+    "loss": "MSE",
+    "selection": "lowest validation MSE"
+  },
+  "boundcorr": {
+    "loss": "MSE + lambda * MAE",
+    "lambda": 1.0,
+    "fallback_rank": 8,
+    "alpha": "tanh(alpha_raw), alpha_raw initialized at 0",
+    "backbone": "trained Single checkpoint of the same dataset, horizon and seed, frozen",
+    "selection": "epoch 0 and later epochs with validation MAE <= epoch-0 validation MAE + 1e-6 are eligible; lowest validation MSE among eligible epochs"
+  },
+  "ablations": {
+    "ablation_mse_only": {
+      "mae_weight": 0.0
+    },
+    "ablation_no_mae_constraint": {
+      "mae_weight": 1.0,
+      "disable_mae_constraint": true
+    },
+    "ablation_rank4": {
+      "mae_weight": 1.0,
+      "fallback_rank": 4
+    },
+    "datasets": [
+      "traffic",
+      "etth1"
+    ],
+    "horizon": 96,
+    "seed": 2026
+  },
+  "hyperparameter_search": {
+    "fallback_rank": [
+      4,
+      8,
+      16
+    ],
+    "lambda": [
+      0,
+      1
+    ],
+    "learning_rate": [
+      0.0001,
+      0.001
+    ],
+    "datasets": [
+      "exchange",
+      "traffic",
+      "etth1"
+    ],
+    "horizon": 96,
+    "seed": 2026,
+    "selection": "validation only"
+  }
+}
